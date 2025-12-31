@@ -1,0 +1,26 @@
+{
+  "name": "buzzboard",
+  "version": "1.0.0",
+  "description": "A modern blogging platform with AI-powered writing assistant, media support, and social features",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "nodemon server/server.js",
+    "generate-test-data": "node scripts/generate-test-data.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "multer": "^1.4.5-lts.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["blog", "writing", "publishing", "chatbot", "ai", "social", "media"],
+  "author": "",
+  "license": "MIT"
+}
